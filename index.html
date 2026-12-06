@@ -1,0 +1,316 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My College Time Table</title>
+
+    <style>
+        body {
+            background-color: white;
+            color: black;
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+
+        .welcome {
+            background-color: black;
+            color: white;
+            text-align: center;
+            padding: 12px;
+            letter-spacing: 2px;
+        }
+
+        header {
+            text-align: center;
+            padding: 25px;
+        }
+
+        header h1 {
+            letter-spacing: 3px;
+        }
+
+        header p {
+            line-height: 1.8;
+        }
+
+        hr {
+            border: 1px solid black;
+        }
+
+        h3 {
+            margin-top: 30px;
+        }
+
+        .quote {
+            text-align: center;
+            font-style: italic;
+            margin: 25px;
+        }
+
+        .table-area {
+            overflow-x: auto;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            text-align: center;
+            min-width: 750px;
+        }
+
+        th {
+            background-color: black;
+            color: white;
+            padding: 15px;
+        }
+
+        td {
+            border: 1px solid black;
+            padding: 15px 10px;
+            line-height: 1.6;
+        }
+
+        tr:hover {
+            background-color: #eeeeee;
+        }
+
+        .day {
+            font-weight: bold;
+        }
+
+        .lunch {
+            text-align: center;
+            border: 1px solid black;
+            padding: 15px;
+            margin-top: 20px;
+            letter-spacing: 3px;
+        }
+
+        li {
+            margin: 10px;
+        }
+
+        .summary {
+            line-height: 2;
+        }
+
+        footer {
+            text-align: center;
+            border-top: 2px solid black;
+            margin-top: 35px;
+            padding: 20px;
+        }
+
+        button {
+            background-color: white;
+            border: 1px solid black;
+            padding: 10px 20px;
+            margin: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: black;
+            color: white;
+        }
+
+        .buttons {
+            text-align: center;
+            margin: 25px;
+        }
+
+        @media print {
+            .welcome, .buttons {
+                display: none;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="welcome">
+        <marquee>WELCOME TO OUR COLLEGE TIME TABLE</marquee>
+    </div>
+
+    <header>
+        <p>DEPARTMENT OF COMPUTER SCIENCE</p>
+
+        <h1>CLASS TIME TABLE</h1>
+
+        <hr width="100">
+
+        <p>
+            Class: II B.Sc Computer Science<br>
+            Semester: IV<br>
+            Academic Year: 2026-2027
+        </p>
+    </header>
+
+    <p class="quote">
+        "Every hour is a new opportunity to learn something."
+    </p>
+
+    <hr>
+
+    <h3 align="center">WEEKLY CLASS SCHEDULE</h3>
+
+    <div class="table-area">
+
+        <table>
+
+            <caption>Monday to Friday</caption>
+
+            <thead>
+                <tr>
+                    <th>DAY</th>
+                    <th>HOUR 1</th>
+                    <th>HOUR 2</th>
+                    <th>HOUR 3</th>
+                    <th>HOUR 4</th>
+                    <th>HOUR 5</th>
+                </tr>
+            </thead>
+
+            <tbody>
+
+                <tr>
+                    <td class="day">MONDAY</td>
+                    <td>Machine Learning - Skill<br>(Subashini)</td>
+                    <td>Machine Learning Lab<br>(Subashini)</td>
+                    <td>Analytical Reasoning &amp; Problem Solving - II<br>(Dr.W. Evangeline Lydia)</td>
+                    <td>FSD using AI - Skill<br>(Subashini)</td>
+                    <td>Applied Statistics<br>(Dr.W. Evangeline Lydia)</td>
+                </tr>
+
+                <tr>
+                    <td class="day">TUESDAY</td>
+                    <td>Machine Learning - Skill<br>(Subashini)</td>
+                    <td>Machine Learning Lab<br>(Subashini)</td>
+                    <td>Network Security<br>(Srisivasankari)</td>
+                    <td>FSD using AI - Skill<br>(Subashini)</td>
+                    <td>Essentials of Effective Communication - Skill<br>(Vijitha Devi J)</td>
+                </tr>
+
+                <tr>
+                    <td class="day">WEDNESDAY</td>
+                    <td>Machine Learning - Skill<br>(Subashini)</td>
+                    <td>Machine Learning Lab<br>(Subashini)</td>
+                    <td>Essentials of Effective Communication - Skill<br>(Vijitha Devi J)</td>
+                    <td>Language - IV<br>(Dr.Mekala)</td>
+                    <td>Analytical Reasoning &amp; Problem Solving - II<br>(Dr.W. Evangeline Lydia)</td>
+                </tr>
+
+                <tr>
+                    <td class="day">THURSDAY</td>
+                    <td>Machine Learning - Skill<br>(Subashini)</td>
+                    <td>Machine Learning Lab<br>(Subashini)</td>
+                    <td>Applied Statistics<br>(Dr.W. Evangeline Lydia)</td>
+                    <td>FSD using AI - Skill<br>(Subashini)</td>
+                    <td>English - IV<br>(Vijitha Devi J)</td>
+                </tr>
+
+                <tr>
+                    <td class="day">FRIDAY</td>
+                    <td>Machine Learning - Skill<br>(Subashini)</td>
+                    <td>Machine Learning Lab<br>(Subashini)</td>
+                    <td>English - IV<br>(Vijitha Devi J)</td>
+                    <td>Network Security<br>(Srisivasankari)</td>
+                    <td>Language - IV<br>(Dr.Mekala)</td>
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+    <div class="lunch">
+        LUNCH BREAK
+        <p>TAKE A BREAK AND GET READY TO LEARN!</p>
+    </div>
+
+    <br>
+    <hr>
+
+    <h3>1. SUBJECTS OFFERED</h3>
+
+    <ol>
+        <li>Machine Learning - Skill</li>
+        <li>Machine Learning Lab</li>
+        <li>Analytical Reasoning &amp; Problem Solving - II</li>
+        <li>FSD using AI - Skill</li>
+        <li>Applied Statistics</li>
+        <li>Network Security</li>
+        <li>Essentials of Effective Communication - Skill</li>
+        <li>Language - IV</li>
+        <li>English - IV</li>
+    </ol>
+
+    <h3>2. WEEKLY CLASS DISTRIBUTION</h3>
+
+    <ul>
+        <li>Monday to Friday</li>
+        <li>5 hours of classes every day</li>
+        <li>10 hours of Machine Learning classes per week</li>
+        <li>3 hours of FSD using AI per week</li>
+        <li>Practical sessions through Machine Learning Lab</li>
+    </ul>
+
+    <h3>3. IMPORTANT INSTRUCTIONS</h3>
+
+    <ol type="A">
+        <li>Students should attend classes regularly.</li>
+        <li>Maintain discipline in the classroom.</li>
+        <li>Complete all assignments on time.</li>
+        <li>Bring the required books and records.</li>
+    </ol>
+
+    <h3>4. CLASSROOM GUIDELINES</h3>
+
+    <dl>
+        <dt><b>Attendance</b></dt>
+        <dd>Students must attend all scheduled classes.</dd>
+
+        <dt><b>Practical Classes</b></dt>
+        <dd>Complete practical exercises and records.</dd>
+
+        <dt><b>Assignments</b></dt>
+        <dd>Submit assignments before the due date.</dd>
+    </dl>
+
+    <h3>5. WEEKLY SUMMARY</h3>
+
+    <div class="summary">
+        <p><b>Total Working Days:</b> 5</p>
+        <p><b>Total Hours Per Day:</b> 5</p>
+        <p><b>Total Weekly Hours:</b> 25</p>
+        <p><b>Department:</b> Computer Science</p>
+    </div>
+
+    <hr>
+
+    <div class="buttons">
+        <button onclick="window.print()">PRINT TIMETABLE</button>
+        <button onclick="window.scrollTo(0,0)">BACK TO TOP</button>
+    </div>
+
+    <footer>
+
+        <h2>MAKE EVERY HOUR COUNT!</h2>
+
+        <p>LEARN • CREATE • ACHIEVE</p>
+
+        <p>
+            Dream Big. Stay Focused. Keep Learning.
+        </p>
+
+        <hr>
+
+        <p>Department of Computer Science</p>
+        <p>All Rights Reserved &copy; 2026</p>
+
+    </footer>
+
+</body>
+</html>

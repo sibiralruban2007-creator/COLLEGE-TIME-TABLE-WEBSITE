@@ -23,7 +23,12 @@ The website provides an easy way for students to view their daily subjects and f
 
 ## Project Structure
 
-
+```text
+College-Time-Table/
+│
+├── index.html
+└── README.md
+```
 
 ## How to Run
 

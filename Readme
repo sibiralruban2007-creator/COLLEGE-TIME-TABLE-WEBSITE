@@ -1,0 +1,54 @@
+# COLLEGE TIME TABLE WEBSITE
+
+## Project Overview
+
+The College Time Table Website is a simple and creative webpage developed to display a weekly college class schedule in an organized format.
+
+The website provides an easy way for students to view their daily subjects and faculty details.
+
+## Features
+
+- Clean black-and-white design
+- Welcome heading
+- College timetable from Monday to Friday
+- Five academic hours per day
+- Subject and faculty details
+- Separate lunch break section
+- Simple and elegant footer
+
+## Technologies Used
+
+- HTML5 – To create the webpage structure.
+- CSS3 – To design and style the timetable.
+
+## Project Structure
+
+
+
+## How to Run
+
+1. Download or clone the project.
+2. Open the folder in Visual Studio Code.
+3. Open `index.html`.
+4. Run using the Live Server extension.
+5. View the website in your browser.
+
+## Learning Outcomes
+
+- Understanding HTML structure.
+- Creating tables using HTML.
+- Using CSS for webpage styling.
+- Working with rows, columns and headings.
+- Designing a simple college webpage.
+
+## Developed By
+
+**Sibiral Ruban**
+
+B.Sc. Computer Science with Artificial Intelligence
+
+## Conclusion
+
+This project helped me understand the fundamentals of HTML and CSS while creating a college timetable webpage.
+
+**LEARN • GROW • ACHIEVE**
